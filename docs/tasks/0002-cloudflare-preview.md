@@ -1,0 +1,3 @@
+# Cloudflare preview
+Publish the game without local data or private Foundation tooling. Validate live room creation, voting, privacy and final scores. Use an isolated Worker secret and automatic expiry. Manual account claim required for retention. Repository implementation goes through owner review.
+Live Chromium verification passed for host creation, joining and reloading. The live API completed 25 questions, rejected duplicate votes, accepted simultaneous votes and produced a five-way tie at 20 points. Preview delivery 95%, overall 99% pending PR publication. Production retention requires account claim.
