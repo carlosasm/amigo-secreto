@@ -1,0 +1,61 @@
+{
+  "name": "amigo-secreto",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || ^24.0.0"
+  },
+  "scripts": {
+    "check:edge": "tsc -p tsconfig.edge.json",
+    "dev": "node scripts/dev.mjs",
+    "start": "node dist/server/server/main.js",
+    "format": "node scripts/gate.mjs format",
+    "format:write": "prettier --write src tests scripts *.json *.ts *.mjs index.html",
+    "lint": "node scripts/gate.mjs lint",
+    "typecheck": "node scripts/gate.mjs typecheck",
+    "test": "node scripts/gate.mjs unit",
+    "test:integration": "node scripts/gate.mjs integration",
+    "test:e2e": "node scripts/gate.mjs e2e",
+    "test:a11y": "node scripts/gate.mjs accessibility",
+    "build": "node scripts/gate.mjs build",
+    "audit": "node scripts/gate.mjs security",
+    "test:container": "node scripts/container-check.mjs",
+    "check:architecture": "node scripts/gate.mjs architecture",
+    "check:unused": "node scripts/gate.mjs unused",
+    "check:duplicates": "node scripts/gate.mjs duplicates",
+    "test:quality-controls": "node scripts/verify-quality-controls.mjs"
+  },
+  "dependencies": {
+    "@fastify/helmet": "13.1.1",
+    "@fastify/static": "10.1.12",
+    "@types/canvas-confetti": "^1.9.0",
+    "canvas-confetti": "^1.9.4",
+    "fastify": "5.12.9",
+    "lucide-react": "^1.91.0",
+    "qrcode.react": "^4.2.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.13.0",
+    "@cloudflare/workers-types": "^5.20261211.1",
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.63.0",
+    "@types/node": "22.20.1",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "@vitejs/plugin-react": "5.2.0",
+    "dependency-cruiser": "18.2.0",
+    "eslint": "10.15.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "jscpd": "5.1.2",
+    "knip": "6.34.0",
+    "prettier": "3.9.6",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.76.0",
+    "vite": "7.3.8",
+    "vitest": "5.1.2"
+  }
+}

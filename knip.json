@@ -1,0 +1,12 @@
+{
+  "entry": [
+    "src/client/main.tsx",
+    "src/client/env.d.ts",
+    "src/server/main.ts",
+    "tests/**/*.ts",
+    "scripts/*.mjs",
+    "edge/worker.ts"
+  ],
+  "project": ["edge/**/*.ts", "src/**/*.{ts,tsx}", "tests/**/*.ts"],
+  "includeEntryExports": true
+}

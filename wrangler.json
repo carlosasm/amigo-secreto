@@ -1,0 +1,10 @@
+{
+  "name": "amigo-secreto-carlosasm",
+  "main": "edge/worker.ts",
+  "compatibility_date": "2026-06-01",
+  "assets": { "directory": "./dist/client" },
+  "durable_objects": {
+    "bindings": [{ "name": "GAMES", "class_name": "GameRoom" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GameRoom"] }]
+}
