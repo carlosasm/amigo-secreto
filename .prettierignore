@@ -1,0 +1,3 @@
+# These machine-owned files use the foundation CLI's JSON formatting.
+foundation.json
+.foundation-lock.json
